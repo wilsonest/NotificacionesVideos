@@ -1,0 +1,15 @@
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\bin\Debug\NotificacionesConVideo.exe.config
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\bin\Debug\NotificacionesConVideo.exe
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\bin\Debug\NotificacionesConVideo.pdb
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\bin\Debug\Interop.WMPLib.dll
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\NotificacionesConVideo.csproj.AssemblyReference.cache
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\Interop.WMPLib.dll
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\NotificacionesConVideo.csproj.ResolveComReference.cache
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\NotificacionesConVideo.Form1.resources
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\NotificacionesConVideo.Properties.Resources.resources
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\NotificacionesConVideo.csproj.GenerateResource.cache
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\NotificacionesConVideo.csproj.CoreCompileInputs.cache
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\NotificacionesConVideo.exe
+C:\Users\WilsonJavierEstradaZ\source\repos\NotificacionesConVideo\NotificacionesConVideo\obj\Debug\NotificacionesConVideo.pdb
